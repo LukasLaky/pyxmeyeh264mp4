@@ -18,3 +18,5 @@ This will produce merged.mp4 in the current working directory of wildcard set of
 ```xmeye_xhm2h264_merge.py -i "c:\Program Files (x86)\VMS\data\users\admin\downloads\*.h264" -o merged.mp4 --merge --h264```
 
 Same as above, but convert result to h264 format.
+
+Based on  https://github.com/angrycoding/xmh264mp4 , converted to python with AI.
